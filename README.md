@@ -4,6 +4,13 @@ A learning project on evaluating LLM applications, and the code behind a blog se
 around one small system under test: a customer-support agent for an imaginary online shop, which handles refund emails
 with tools (look up a customer, look up an order, refund, escalate, close the ticket).
 
+The series:
+
+1. [A passing grade](https://spencerclark.dev/blog/a-passing-grade/)
+2. [Who grades the grader](https://spencerclark.dev/blog/who-grades-the-grader/)
+3. [From production traffic to regression tests](https://spencerclark.dev/blog/real-traffic-to-regression-tests/)
+4. [One test, eight toolboxes](https://spencerclark.dev/blog/one-test-eight-toolboxes/)
+
 The plan is in [docs/spec.md](docs/spec.md). What each phase found is in [docs/findings.md](docs/findings.md).
 
 ## Layout
